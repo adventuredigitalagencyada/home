@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adventure Digital Agency - Your Digital Playground</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #df2189 0%, #236299 100%);
+        }
+        
+        .playful-text { letter-spacing: -0.02em;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', sans-serif;
+            letter-spacing: -0.05em;
+        }
+        
+        .hover-underline-animation {
+            display: inline-block;
+            position: relative;
+        }
+        
+        .hover-underline-animation:after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            transform: scaleX(0);
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #4F46E5;
+            transform-origin: bottom right;
+            transition: transform 0.25s ease-out;
+        }
+        
+        .hover-underline-animation:hover:after {
+            transform: scaleX(1);
+            transform-origin: bottom left;
+        }
+    </style>
+
+<style>
+/* Override default button and anchor button styles */
+button, 
+a[class*="bg-blue"], 
+button[class*="bg-blue"] {
+    background-color: #df2189 !important;
+    color: #fff !important;
+    border: none;
+}
+button:hover, 
+a[class*="bg-blue"]:hover, 
+button[class*="bg-blue"]:hover {
+    background-color: #c41e7b !important;
+    color: #fff !important;
+}
+</style>
+
+
+<style>
+.card img.rounded-xl { display:block; }
+</style>
+
+</head>
+<body class="font-sans scroll-smooth">\n
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur border-b border-[#236299]/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2 font-semibold text-[#236299]">
+                <span class="inline-block w-2.5 h-2.5 rounded-full bg-[#df2189]"></span>
+                <span>Adventure Digital Agency</span>
+            </a>
+            <nav class="hidden md:flex items-center gap-6 text-sm" aria-label="Primary">
+                <a href="#about" class="text-gray-700 hover:text-[#df2189]">About</a>
+                <a href="#compass" class="text-gray-700 hover:text-[#df2189]">Compass</a>
+                <a href="#services" class="text-gray-700 hover:text-[#df2189]">Services</a>
+                <a href="#pricing" class="text-gray-700 hover:text-[#df2189]">Pricing</a>
+                <a href="#partners" class="text-gray-700 hover:text-[#df2189]">Partners</a>
+                <a href="#team" class="text-gray-700 hover:text-[#df2189]">Team</a>
+                <a href="#why" class="text-gray-700 hover:text-[#df2189]">Why Us</a>
+                <a href="#contact" class="text-white bg-[#df2189] hover:bg-[#c41e7b] px-3 py-1.5 rounded-full">Start</a>
+            </nav>
+        </div>
+    </header>
+\n    <style>section{scroll-margin-top:5rem}</style>
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white pt-40 pb-28 px-4 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-20">
+            <div class="absolute top-1/4 left-1/4 w-64 h-64 rounded-full bg-[#236299]/30 mix-blend-overlay filter blur-3xl"></div>
+            <div class="absolute bottom-1/3 right-1/4 w-80 h-80 rounded-full bg-[#df2189]/30 mix-blend-overlay filter blur-3xl"></div>
+        </div>
+        <div class="container mx-auto text-center">
+            <h1 class="text-5xl md:text-7xl font-bold mb-5 playful-text relative z-10">Your Digital <span class="text-yellow-300">Playground.</span></h1>
+            <p class="text-xl md:text-3xl mb-10 max-w-2xl mx-auto relative z-10">Where Brands Play to Win. <span class="font-semibold">Playful Ideas. Serious Results.</span></p>
+            <a href="#contact" class="inline-block bg-[#df2189] hover:bg-[#c41e7b] text-white font-bold py-4 px-10 rounded-full text-lg transition-all duration-300 transform hover:scale-105 hover:shadow-lg shadow-[#df2189]/30 relative z-10">
+                Start Your Adventure
+            </a>
+        </div>
+    </section>
+
+    <!-- About Us -->\n    <a id="about"></a>
+    <section class="py-20 px-4 bg-gradient-to-b from-gray-50 to-white">
+        <div class="container mx-auto max-w-3xl">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800 relative">
+                <span class="relative inline-block">
+                    About Us
+                    <span class="absolute bottom-0 left-0 w-full h-2 bg-[#236299]/20 opacity-60 -z-10"></span>
+                </span>
+            </h2>
+            <p class="text-lg leading-relaxed text-gray-700 mb-5">
+                At Adventure Digital Agency (ADA), we believe marketing should feel like play — creative, exciting, and full of possibility — but always backed by a strategy that delivers serious results.
+            </p>
+            <p class="text-lg leading-relaxed text-gray-700 mb-5">
+                We're not just a digital agency. We're your partners in building bold campaigns, seamless systems, and unforgettable brands. From social media magic to websites that work, we create a playground where your business thrives and your audience connects.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-[#236299]/20 hover:shadow-lg hover:-translate-y-2 transition-all duration-300 hover:shadow-lg hover:shadow-xl">
+                    <div class="text-[#236299] text-3xl mb-4">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Clarity</h3>
+                    <p class="text-gray-600">No jargon, no fluff</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-[#236299]/20 hover:shadow-lg hover:-translate-y-2 transition-all duration-300 hover:shadow-lg hover:shadow-xl">
+                    <div class="text-[#236299] text-3xl mb-4">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Creativity</h3>
+                    <p class="text-gray-600">Bold, scroll-stopping ideas</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-[#236299]/20 hover:shadow-lg hover:-translate-y-2 transition-all duration-300 hover:shadow-lg hover:shadow-xl">
+                    <div class="text-[#236299] text-3xl mb-4">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Consistency</h3>
+                    <p class="text-gray-600">So your audience remembers you</p>
+                </div>
+            </div>
+            <div class="bg-[#236299]/5 border-l-4 border-purple-600 p-4 mt-12">
+                <div class="flex items-start">
+                    <div class="flex-shrink-0 text-[#236299] mr-3">
+                        <i class="fas fa-lightbulb text-xl"></i>
+                    </div>
+                    <p class="text-lg font-medium text-gray-800">
+                        Our Philosophy: Marketing is not a burden. It's a playground — and we're here to help you win the game.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision, Mission & Goals -->\n    <a id="compass"></a>
+    <section class="py-20 px-4 bg-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-1/4 left-1/4 w-64 h-64 rounded-full bg-[#236299]/30 mix-blend-overlay filter blur-3xl"></div>
+            <div class="absolute bottom-1/3 right-1/4 w-80 h-80 rounded-full bg-[#df2189]/30 mix-blend-overlay filter blur-3xl"></div>
+        </div>
+        <div class="container mx-auto max-w-3xl relative z-10">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800 relative">
+                <span class="relative inline-block">
+                    Our Compass
+                    <span class="absolute bottom-0 left-0 w-full h-2 bg-[#236299]/20 opacity-60 -z-10"></span>
+                </span>
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <!-- Vision Card -->
+                <div class="bg-gradient-to-br from-purple-50 to-white p-8 rounded-xl shadow-lg border border-[#236299]/20 transform hover:scale-105 transition-all duration-300">
+                    <div class="bg-[#df2189] text-white w-14 h-14 rounded-full flex items-center justify-center mb-5 mx-auto">
+                        <i class="fas fa-eye text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#236299] mb-3 text-center">Vision</h3>
+                    <p class="leading-relaxed text-gray-700 text-center">
+                        To create a world where businesses thrive through creativity, strategy, and fearless play.
+                    </p>
+                </div>
+
+                <!-- Mission Card -->
+                <div class="bg-gradient-to-br from-purple-50 to-white p-8 rounded-xl shadow-lg border border-[#236299]/20 transform hover:scale-105 transition-all duration-300">
+                    <div class="bg-[#236299] text-white w-14 h-14 rounded-full flex items-center justify-center mb-5 mx-auto">
+                        <i class="fas fa-bullseye text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#236299] mb-3 text-center">Mission</h3>
+                    <p class="leading-relaxed text-gray-700 text-center">
+                        We turn bold, playful ideas into powerful marketing strategies that attract, engage, and convert—without the traditional agency bloat.
+                    </p>
+                </div>
+
+                <!-- Goals Card -->
+                <div class="bg-gradient-to-br from-purple-50 to-white p-8 rounded-xl shadow-lg border border-[#236299]/20 transform hover:scale-105 transition-all duration-300">
+                    <div class="bg-purple-600 text-white w-14 h-14 rounded-full flex items-center justify-center mb-5 mx-auto">
+                        <i class="fas fa-flag-checkered text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#236299] mb-3 text-center">Our Goals</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#df2189] mt-1 mr-2"></i>
+                            <span>Empower businesses to compete with giants</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>Premium quality at accessible rates</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>Client wins = our wins</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-r from-[#236299] to-[#df2189] p-8 rounded-xl text-center">
+                <h3 class="text-2xl font-bold text-white mb-4">Why This Matters</h3>
+                <p class="text-white opacity-90">
+                    We're not just building campaigns - we're creating a movement where businesses can play to win. 
+                    Because when marketing feels like play, everyone wins.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->\n    <a id="services"></a>
+    <section class="py-20 px-4 bg-gradient-to-b from-white to-gray-50">
+        <div class="container mx-auto max-w-7xl">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800 relative">
+                <span class="relative inline-block">
+                    Our Core Services
+                    <span class="absolute bottom-0 left-0 w-full h-2 bg-[#236299]/20 opacity-60 -z-10"></span>
+                </span>
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+                <!-- Creative Sparks -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-[#236299]/20 hover:shadow-lg hover:-translate-y-2 transition-all duration-300 hover:shadow-lg hover:shadow-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-[#236299]/10 p-3 rounded-full mr-4">
+                            <i class="fas fa-paint-brush text-[#236299] text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Creative Sparks</h3>
+                    </div>
+                    <p class="leading-relaxed text-gray-700 mb-4">Stories told through scroll-stopping visuals, words, and videos.</p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li><i class="fas fa-check text-[#236299] mr-2"></i> Social Media Management</li>
+                        <li><i class="fas fa-check text-[#236299] mr-2"></i> Copywriting & Storytelling</li>
+                        <li><i class="fas fa-check text-[#236299] mr-2"></i> Custom Graphics, Reels, Video Editing</li>
+                    </ul>
+                    <p class="mt-4 text-[#236299] font-medium">Creativity that connects and converts.</p>
+                </div>
+
+                <!-- Treasure Hunting -->
+                <div class="bg-gray-100 p-8 rounded-xl border border-[#236299]/20 shadow-lg hover:shadow-lg hover:-translate-y-2 transition-all duration-300 hover:shadow-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-[#236299]/10 p-3 rounded-full mr-4">
+                            <i class="fas fa-search-dollar text-[#236299] text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Treasure Hunting</h3>
+                    </div>
+                    <p class="leading-relaxed text-gray-700 mb-4">We don't just drive clicks. We bring in clients.</p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li><i class="fas fa-check text-[#236299] mr-2"></i> Paid Ads (Facebook & Google)</li>
+                        <li><i class="fas fa-check text-[#236299] mr-2"></i> Lead Generation Campaigns</li>
+                        <li><i class="fas fa-check text-[#236299] mr-2"></i> Engagement & Community Growth</li>
+                    </ul>
+                    <p class="mt-4 text-[#236299] font-medium">Leads that last. Clients that stay.</p>
+                </div>
+
+                <!-- Basecamp Building -->
+                <div class="bg-gray-100 p-8 rounded-xl border border-[#236299]/20 shadow-lg hover:shadow-lg hover:-translate-y-2 transition-all duration-300 hover:shadow-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-[#236299]/10 p-3 rounded-full mr-4">
+                            <i class="fas fa-code text-[#236299] text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Basecamp Building</h3>
+                    </div>
+                    <p class="leading-relaxed text-gray-700 mb-4">A strong digital home base that grows with you.</p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li><i class="fas fa-check text-[#236299] mr-2"></i> Web Design & Development</li>
+                        <li><i class="fas fa-check text-[#236299] mr-2"></i> Web Management & Optimization</li>
+                        <li><i class="fas fa-check text-[#236299] mr-2"></i> GHL Automation</li>
+                    </ul>
+                    <p class="mt-4 text-[#236299] font-medium">Your digital basecamp for success.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->\n    <a id="pricing"></a>
+    <section class="py-20 px-4 bg-gradient-to-b from-gray-50 to-white">
+        <div class="container mx-auto max-w-7xl">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800 relative">
+                <span class="relative inline-block">
+                    Pricing Packages
+                    <span class="absolute bottom-0 left-0 w-full h-2 bg-[#236299]/20 opacity-60 -z-10"></span>
+                </span>
+            </h2>
+            <p class="text-center text-lg text-gray-700 mb-12 max-w-3xl mx-auto">
+                Choose your path — from first steps to the summit, we've got a plan that fits your adventure.
+            </p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Explorer -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-[#236299]/20 hover:shadow-lg hover:-translate-y-2 transition-all duration-300 hover:shadow-lg hover:shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1520975922322-54e9b3d8d6f7?q=80&w=1200&auto=format&fit=crop" alt="Starter tools laid out on desk" loading="lazy" class="w-full h-40 object-cover rounded-xl mb-4 shadow-md">
+
+                    <h3 class="text-2xl font-bold text-center mb-4">Explorer</h3>
+                    <p class="text-center text-gray-600 mb-5">Your first step off Basecamp</p>
+                    <div class="text-center mb-5">
+                        <span class="text-4xl font-bold">$550</span>
+                        <span class="text-gray-600">/month</span>
+                    </div>
+                    <ul class="space-y-3 mb-5">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>Social Media Management (up to 2 platforms)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>10 Custom Graphics/month</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>4 Short-Form Videos or Reels/month</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>Basic Copywriting (captions + posts)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>1-hour engagement</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>Monthly Progress Report</span>
+                        </li>
+                    </ul>
+                    <p class="text-[#236299] font-medium text-center mt-4">
+                        Perfect for small businesses or startups testing the waters.
+                    </p>
+                    <button class="w-full mt-auto bg-[#df2189] hover:bg-[#c41e7b] text-white font-bold py-3 px-4 rounded transition duration-300">Choose Plan</button>
+                </div>
+
+                <!-- Adventurer -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border-[#236299]/20 border-[#236299]/20 transform scale-105 relative z-10 hover:shadow-lg hover:-translate-y-2 transition-all duration-300 hover:shadow-lg hover:shadow-xl">
+                    <div class="absolute top-0 right-0 bg-[#df2189] text-white px-3 py-1 text-sm font-bold rounded-bl-lg">
+                        POPULAR
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1200&auto=format&fit=crop" alt="Creative workspace flatlay" loading="lazy" class="w-full h-40 object-cover rounded-xl mb-4 shadow-md">
+
+                    <h3 class="text-2xl font-bold text-center mb-4">Adventurer</h3>
+                    <p class="text-center text-gray-600 mb-5">Climbing higher, seeing further</p>
+                    <div class="text-center mb-5">
+                        <span class="text-4xl font-bold">$1,050</span>
+                        <span class="text-gray-600">/month</span>
+                    </div>
+                    <ul class="space-y-3 mb-5">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>Social Media Management (up to 3 platforms)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>15 Custom Graphics/month</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>8 Short-Form Videos or Reels/month</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>Copywriting (social + website/blog)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>Paid Ads Management (ad spend billed separately)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>GHL Automation (basic funnels, email sequences)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>3 hrs engagement</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>Biweekly Strategy Calls</span>
+                        </li>
+                    </ul>
+                    <p class="text-[#236299] font-medium text-center mt-4">
+                        The sweet spot for businesses that want consistent growth and stronger systems.
+                    </p>
+                    <button class="w-full mt-auto bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 px-4 rounded transition duration-300">
+                        Choose Plan
+                    </button>
+                </div>
+
+                <!-- Trailblazer -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-[#236299]/20 hover:shadow-lg hover:-translate-y-2 transition-all duration-300 hover:shadow-lg hover:shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1474631245212-32dc3c8310c6?q=80&w=1200&auto=format&fit=crop" alt="High-end workstation setup" loading="lazy" class="w-full h-40 object-cover rounded-xl mb-4 shadow-md">
+
+                    <h3 class="text-2xl font-bold text-center mb-4">Trailblazer</h3>
+                    <p class="text-center text-gray-600 mb-5">Owning the peak, setting the path</p>
+                    <div class="text-center mb-5">
+                        <span class="text-4xl font-bold">$2,050</span>
+                        <span class="text-gray-600">/month</span>
+                    </div>
+                    <ul class="space-y-3 mb-5">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>Social Media Management (up to 4 platforms)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>30 Custom Graphics/month</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>15 Short-Form Videos or Reels/month</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>Copywriting (social, email, website, campaigns)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>Paid Ads Management (ad spend billed separately)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>Advanced GHL Automation</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>Web Development (landing pages, funnels, optimizations)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>Weekly Strategy & Growth Calls</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>4 hrs engagement</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-[#236299] mt-1 mr-2"></i>
+                            <span>Dedicated Account Manager</span>
+                        </li>
+                    </ul>
+                    <p class="text-[#236299] font-medium text-center mt-4">
+                        For businesses that want ADA as their full marketing team.
+                    </p>
+                    <button class="w-full mt-auto bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 px-4 rounded transition duration-300">
+                        Choose Plan
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Add-Ons -->
+    <section class="py-20 px-4 bg-white">
+        <div class="container mx-auto max-w-6xl">
+            <h2 class="text-4xl font-bold text-center mb-5 text-gray-800 relative">
+                <span class="relative inline-block">
+                    A La Carte Add-Ons
+                    <span class="absolute bottom-0 left-0 w-full h-2 bg-[#236299]/20 opacity-60 -z-10"></span>
+                </span>
+            </h2>
+            <p class="text-xl text-center text-gray-700 mb-12 max-w-3xl mx-auto">
+                Affordable doesn't mean average. Even our add-ons deliver top-notch ADA creativity and strategy.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Creative & Content -->
+                <div class="bg-gray-50 p-6 rounded-xl border border-[#236299]/20 hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-[#df2189] text-white p-3 rounded-full mr-4">
+                            <i class="fas fa-paint-brush text-xl"></i>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=1200&auto=format&fit=crop" alt="Creative content storyboard" loading="lazy" class="w-full h-40 object-cover rounded-xl mb-4 shadow-md">
+
+                        <h3 class="text-xl font-bold">Creative & Content</h3>
+                    </div>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex justify-between">
+                            <span>Extra Custom Graphics with Captions</span>
+                            <span class="font-medium">$15 each</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Carousel Posts (up to 10 slides)</span>
+                            <span class="font-medium">$25 each</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Blog/Article Writing (800–1000 words)</span>
+                            <span class="font-medium">$30 each</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Logo Design</span>
+                            <span class="font-medium">$150 (one-time)</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Brand Kit (colors, fonts, guidelines)</span>
+                            <span class="font-medium">$300 (one-time)</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Video & Motion -->
+                <div class="bg-gray-50 p-6 rounded-xl border border-[#236299]/20 hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-[#236299] text-white p-3 rounded-full mr-4">
+                            <i class="fas fa-video text-xl"></i>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1526178610350-3e4d1c1a02a0?q=80&w=1200&auto=format&fit=crop" alt="Video editor timeline" loading="lazy" class="w-full h-40 object-cover rounded-xl mb-4 shadow-md">
+
+                        <h3 class="text-xl font-bold">Video & Motion</h3>
+                    </div>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex justify-between">
+                            <span>Extra Reels / Short-Form Videos</span>
+                            <span class="font-medium">$50 each</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Video Editing (up to 3 min)</span>
+                            <span class="font-medium">$95 each</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Explainer/Promo Video</span>
+                            <span class="font-medium">Starts at $200</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Ads & Growth -->
+                <div class="bg-gray-50 p-6 rounded-xl border border-[#236299]/20 hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-[#df2189] text-white p-3 rounded-full mr-4">
+                            <i class="fas fa-bullseye text-xl"></i>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1551281044-8b39f77c4c07?q=80&w=1200&auto=format&fit=crop" alt="Marketing analytics dashboard" loading="lazy" class="w-full h-40 object-cover rounded-xl mb-4 shadow-md">
+
+                        <h3 class="text-xl font-bold">Ads & Growth</h3>
+                    </div>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex justify-between">
+                            <span>Paid Ads Setup (FB or Google)</span>
+                            <span class="font-medium">$150 (one-time)</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Ads Management (monthly, outside packages)</span>
+                            <span class="font-medium">$200</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Lead Generation Campaigns</span>
+                            <span class="font-medium">$350/campaign/month</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Web & Systems -->
+                <div class="bg-gray-50 p-6 rounded-xl border border-[#236299]/20 hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-[#236299] text-white p-3 rounded-full mr-4">
+                            <i class="fas fa-code text-xl"></i>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1200&auto=format&fit=crop" alt="Developers collaborating" loading="lazy" class="w-full h-40 object-cover rounded-xl mb-4 shadow-md">
+
+                        <h3 class="text-xl font-bold">Web & Systems</h3>
+                    </div>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex justify-between">
+                            <span>Landing Page Design & Build</span>
+                            <span class="font-medium">$300 each</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Website Development (multi-page)</span>
+                            <span class="font-medium">Custom Quote</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Web Management (monthly updates)</span>
+                            <span class="font-medium">$200 / month</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>GHL Automation</span>
+                            <span class="font-medium">$100 per workflow</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Strategy & Support -->
+                <div class="bg-gray-50 p-6 rounded-xl border border-[#236299]/20 hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-[#df2189] text-white p-3 rounded-full mr-4">
+                            <i class="fas fa-chart-line text-xl"></i>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1552581234-26160f608093?q=80&w=1200&auto=format&fit=crop" alt="Strategy workshop whiteboard" loading="lazy" class="w-full h-40 object-cover rounded-xl mb-4 shadow-md">
+
+                        <h3 class="text-xl font-bold">Strategy & Support</h3>
+                    </div>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex justify-between">
+                            <span>Extra Engagement (per hour)</span>
+                            <span class="font-medium">$10</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>1:1 Strategy Call (60 mins)</span>
+                            <span class="font-medium">$150</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Monthly Consulting</span>
+                            <span class="font-medium">$300</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center">
+                <p class="text-xl font-medium text-gray-800 mb-5">
+                    ⚡ Start with a package, sprinkle in add-ons, and scale your adventure your way.
+                </p>
+                <button class="bg-[#df2189] hover:bg-[#c41e7b] text-white font-bold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105 mt-8">
+                    Build Your Custom Plan
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->\n    <a id="partners"></a>
+    <section class="py-20 px-4 bg-white">
+        <div class="container mx-auto max-w-7xl">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800 relative">
+                <span class="relative inline-block">
+                    Our Adventure Partners
+                    <span class="absolute bottom-0 left-0 w-full h-2 bg-[#236299]/20 opacity-60 -z-10"></span>
+                </span>
+            </h2>
+            <p class="text-center text-lg text-gray-700 mb-12 max-w-3xl mx-auto">
+                We've had the joy of collaborating with amazing brands:
+            </p>
+            
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-8">
+                <div class="flex justify-center">
+                    <img src="http://static.photos/technology/200x200/1" alt="Titan CoreX SLR" class="h-16 object-contain grayscale hover:grayscale-0 transition-all">
+                </div>
+                <div class="flex justify-center">
+                    <img src="http://static.photos/technology/200x200/2" alt="WeMoke" class="h-16 object-contain grayscale hover:grayscale-0 transition-all">
+                </div>
+                <div class="flex justify-center">
+                    <img src="http://static.photos/technology/200x200/3" alt="Peel50" class="h-16 object-contain grayscale hover:grayscale-0 transition-all">
+                </div>
+                <div class="flex justify-center">
+                    <img src="http://static.photos/technology/200x200/4" alt="AME Trade" class="h-16 object-contain grayscale hover:grayscale-0 transition-all">
+                </div>
+                <div class="flex justify-center">
+                    <img src="http://static.photos/technology/200x200/5" alt="Emerge" class="h-16 object-contain grayscale hover:grayscale-0 transition-all">
+                </div>
+                <div class="flex justify-center">
+                    <img src="http://static.photos/travel/200x200/1" alt="Anticipation Villa" class="h-16 object-contain grayscale hover:grayscale-0 transition-all">
+                </div>
+                <div class="flex justify-center">
+                    <img src="http://static.photos/education/200x200/1" alt="Leadership4Success" class="h-16 object-contain grayscale hover:grayscale-0 transition-all">
+                </div>
+                <div class="flex justify-center">
+                    <img src="http://static.photos/gaming/200x200/1" alt="Absolute Kaos Gaming" class="h-16 object-contain grayscale hover:grayscale-0 transition-all">
+                </div>
+                <div class="flex justify-center">
+                    <img src="http://static.photos/technology/200x200/6" alt="Dominanz Media Group" class="h-16 object-contain grayscale hover:grayscale-0 transition-all">
+                </div>
+                <div class="flex justify-center">
+                    <img src="http://static.photos/technology/200x200/7" alt="CompulabsCloud" class="h-16 object-contain grayscale hover:grayscale-0 transition-all">
+                </div>
+                <div class="flex justify-center">
+                    <img src="http://static.photos/people/200x200/3" alt="Remote Hero" class="h-16 object-contain grayscale hover:grayscale-0 transition-all">
+                </div>
+                <div class="flex justify-center">
+                    <img src="http://static.photos/design/200x200/1" alt="Base Creative Design" class="h-16 object-contain grayscale hover:grayscale-0 transition-all">
+                </div>
+                <div class="flex justify-center">
+                    <img src="http://static.photos/food/200x200/1" alt="TrophyCoffee" class="h-16 object-contain grayscale hover:grayscale-0 transition-all">
+                </div>
+                <div class="flex justify-center">
+                    <img src="http://static.photos/legal/200x200/1" alt="FloCoast Notary" class="h-16 object-contain grayscale hover:grayscale-0 transition-all">
+                </div>
+                <div class="flex justify-center">
+                    <img src="http://static.photos/construction/200x200/1" alt="Dunedin Roofing" class="h-16 object-contain grayscale hover:grayscale-0 transition-all">
+                </div>
+            </div>
+
+            <p class="text-center text-lg text-[#236299] font-medium mt-12">
+                ✨ Your brand could be next.
+            </p>
+        </div>
+    </section>
+
+    <!-- Team -->\n    <a id="team"></a>
+    <section class="py-20 px-4 bg-gradient-to-b from-white to-gray-50">
+        <div class="container mx-auto max-w-7xl">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800 relative">
+                <span class="relative inline-block">
+                    Core Leaders
+                    <span class="absolute bottom-0 left-0 w-full h-2 bg-[#236299]/20 opacity-60 -z-10"></span>
+                </span>
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-3xl mx-auto">
+                <!-- Karla -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-lg transition-all duration-300 hover:-translate-y-2 border border-[#236299]/20 text-center hover:shadow-lg hover:shadow-xl">
+                    <img src="http://static.photos/people/200x200/1" alt="Karla Pascua" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover border-4 border-[#df2189]">
+                    <h3 class="text-xl font-bold mb-1">Karla Pascua</h3>
+                    <p class="text-[#df2189] font-medium mb-2">Lead Digital Strategist</p>
+                    <p class="text-gray-600 italic mb-4">Charting bold ideas into winning strategies.</p>
+                    <p class="leading-relaxed text-gray-700">
+                        <span class="font-medium">Playground superpower:</span> Seeing the big picture and mapping the path from playful idea to serious growth.
+                    </p>
+                </div>
+
+                <!-- Mark -->
+                <div class="bg-white p-8 rounded-xl shadow-lg text-center hover:shadow-lg hover:-translate-y-2 transition-all duration-300 border border-[#236299]/20 hover:shadow-xl">
+                    <img src="http://static.photos/people/200x200/2" alt="Mark Pascua" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover border-4 border-[#236299]">
+                    <h3 class="text-xl font-bold mb-1">Mark Pascua</h3>
+                    <p class="text-[#236299] font-medium mb-2">Lead Designer & Web Developer</p>
+                    <p class="text-gray-600 italic mb-4">Designing and building playgrounds that brands can thrive in.</p>
+                    <p class="leading-relaxed text-gray-700">
+                        <span class="font-medium">Playground superpower:</span> Transforming imagination into stunning visuals and digital experiences that last.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Supporting Crew -->
+    <section class="py-20 px-4 bg-white">
+        <div class="container mx-auto max-w-7xl">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800 relative">
+                <span class="relative inline-block">
+                    Supporting Playground Crew
+                    <span class="absolute bottom-0 left-0 w-full h-2 bg-[#236299]/20 opacity-60 -z-10"></span>
+                </span>
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Word Wizard -->
+                <div class="bg-gray-50 p-6 rounded-xl border border-[#236299]/20 hover:shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-[#df2189] text-white p-3 rounded-full mr-4">
+                            <i class="fas fa-feather-alt text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">The Word Wizard</h3>
+                    </div>
+                    <p class="text-gray-600 italic mb-3">Turning words into worlds that inspire action.</p>
+                    <p class="leading-relaxed text-gray-700">
+                        <span class="font-medium">Playground superpower:</span> Casting copywriting spells that engage, connect, and convert audiences.
+                    </p>
+                </div>
+
+                <!-- The Connector -->
+                <div class="bg-gray-50 p-6 rounded-xl border border-[#236299]/20 hover:shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-[#236299] text-white p-3 rounded-full mr-4">
+                            <i class="fas fa-comments text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">The Connector</h3>
+                    </div>
+                    <p class="text-gray-600 italic mb-3">Where conversations spark and communities grow.</p>
+                    <p class="leading-relaxed text-gray-700">
+                        <span class="font-medium">Playground superpower:</span> Building bridges between brands and audiences, keeping engagement alive.
+                    </p>
+                </div>
+
+                <!-- Treasure Hunter -->
+                <div class="bg-gray-50 p-6 rounded-xl border border-[#236299]/20 hover:shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-[#df2189] text-white p-3 rounded-full mr-4">
+                            <i class="fas fa-search-dollar text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">The Treasure Hunter</h3>
+                    </div>
+                    <p class="text-gray-600 italic mb-3">Finding hidden leads and unearthing real ROI.</p>
+                    <p class="leading-relaxed text-gray-700">
+                        <span class="font-medium">Playground superpower:</span> Digging deep into data to strike gold with campaigns that deliver.
+                    </p>
+                </div>
+
+                <!-- The Animator -->
+                <div class="bg-gray-50 p-6 rounded-xl border border-[#236299]/20 hover:shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-[#236299] text-white p-3 rounded-full mr-4">
+                            <i class="fas fa-video text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">The Animator</h3>
+                    </div>
+                    <p class="text-gray-600 italic mb-3">Bringing stories to life, one frame at a time.</p>
+                    <p class="leading-relaxed text-gray-700">
+                        <span class="font-medium">Playground superpower:</span> Turning static ideas into motion magic that grabs attention and drives impact.
+                    </p>
+                </div>
+
+                <!-- The Engineer -->
+                <div class="bg-gray-50 p-6 rounded-xl border border-[#236299]/20 hover:shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-[#df2189] text-white p-3 rounded-full mr-4">
+                            <i class="fas fa-cogs text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">The Engineer</h3>
+                    </div>
+                    <p class="text-gray-600 italic mb-3">Keeping the playground running behind the scenes.</p>
+                    <p class="leading-relaxed text-gray-700">
+                        <span class="font-medium">Playground superpower:</span> Building smart systems that save time, scale growth, and keep everything seamless.
+                    </p>
+                </div>
+
+                <!-- The Adventure Guide -->
+                <div class="bg-gray-50 p-6 rounded-xl border border-[#236299]/20 hover:shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-[#236299] text-white p-3 rounded-full mr-4">
+                            <i class="fas fa-compass text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">The Adventure Guide</h3>
+                    </div>
+                    <p class="text-gray-600 italic mb-3">Guiding every step, so your adventure is always on track.</p>
+                    <p class="leading-relaxed text-gray-700">
+                        <span class="font-medium">Playground superpower:</span> Turning complex projects into smooth journeys with clarity, care, and direction.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose ADA -->\n    <a id="why"></a>
+    <section class="py-20 px-4 bg-gradient-to-b from-gray-50 to-white">
+        <div class="container mx-auto max-w-3xl">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800 relative">
+                <span class="relative inline-block">
+                    Why Choose ADA?
+                    <span class="absolute bottom-0 left-0 w-full h-2 bg-[#236299]/20 opacity-60 -z-10"></span>
+                </span>
+            </h2>
+            
+            <div class="space-y-8">
+                <!-- Point 1 -->
+                <div class="flex flex-col md:flex-row gap-6 items-start">
+                    <div class="bg-[#df2189] text-white p-3 rounded-full flex-shrink-0">
+                        <i class="fas fa-lightbulb text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2 text-gray-800">Playful creativity with serious results</h3>
+                        <p class="leading-relaxed text-gray-700">
+                            We believe business growth shouldn't feel boring. That's why we mix imagination with strategy, creating campaigns that are not only fun, bold, and engaging but also grounded in data-driven tactics that move the needle.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Point 2 -->
+                <div class="flex flex-col md:flex-row gap-6 items-start">
+                    <div class="bg-[#236299] text-white p-3 rounded-full flex-shrink-0">
+                        <i class="fas fa-tags text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2 text-gray-800">Premium quality without premium price tags</h3>
+                        <p class="leading-relaxed text-gray-700">
+                            Big agency expertise, without the big-agency bill. We're committed to delivering top-tier design, strategy, and execution at rates that make sense for small and growing businesses. Think of us as your full creative team — without the overhead.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Point 3 -->
+                <div class="flex flex-col md:flex-row gap-6 items-start">
+                    <div class="bg-[#df2189] text-white p-3 rounded-full flex-shrink-0">
+                        <i class="fas fa-chart-line text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2 text-gray-800">Strategies that bring real growth</h3>
+                        <p class="leading-relaxed text-gray-700">
+                            We're not here for empty likes or fleeting trends. Every campaign, piece of content, and system we build is designed to deliver long-term value — more leads, stronger brand presence, higher conversions, and measurable business growth.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Point 4 -->
+                <div class="flex flex-col md:flex-row gap-6 items-start">
+                    <div class="bg-[#236299] text-white p-3 rounded-full flex-shrink-0">
+                        <i class="fas fa-users text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2 text-gray-800">A one-stop digital team</h3>
+                        <p class="leading-relaxed text-gray-700">
+                            No more juggling multiple freelancers or agencies. With ADA, you get a complete crew of strategists, designers, storytellers, ad experts, and tech builders working together to grow your brand. Whether it's content, ads, automation, or web, we've got your adventure covered.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->\n    <a id="contact"></a>
+    <section class="gradient-bg text-white pt-40 pb-28 px-4 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-20">
+            <div class="absolute top-1/4 left-1/4 w-64 h-64 rounded-full bg-[#236299]/30 mix-blend-overlay filter blur-3xl"></div>
+            <div class="absolute bottom-1/3 right-1/4 w-80 h-80 rounded-full bg-[#df2189]/30 mix-blend-overlay filter blur-3xl"></div>
+        </div>
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-8 relative z-10">Ready to step into Your <span class="text-yellow-300">Digital Playground?</span></h2>
+            <p class="text-xl md:text-2xl mb-10 max-w-2xl mx-auto relative z-10">
+                Let's build, grow, and succeed—<span class="font-semibold">together.</span>
+            </p>
+            <a href="#contact" class="inline-block bg-[#df2189] hover:bg-[#c41e7b] text-white font-bold py-4 px-10 rounded-full text-lg transition-all duration-300 transform hover:scale-105 hover:shadow-lg shadow-[#df2189]/30 relative z-10">Start Your Adventure Here</a>
+        </div>
+    </section>
+
+    <script>
+        AOS.init();
+        feather.replace();
+    </script>
+</body>
+</html>
